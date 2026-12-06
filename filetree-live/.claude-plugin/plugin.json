@@ -1,0 +1,6 @@
+{
+  "name": "filetree-live",
+  "version": "0.4.3",
+  "description": "File tree pane that highlights the files Claude is reading or editing right now.",
+  "types": "./types/index.d.ts"
+}

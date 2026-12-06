@@ -1,0 +1,20 @@
+{
+  "name": "my-mods",
+  "owner": {
+    "name": "thomas"
+  },
+  "plugins": [
+    {
+      "name": "filetree-live",
+      "source": "./filetree-live"
+    },
+    {
+      "name": "usage-line",
+      "source": "./usage-line"
+    },
+    {
+      "name": "flow-map",
+      "source": "./flow-map"
+    }
+  ]
+}

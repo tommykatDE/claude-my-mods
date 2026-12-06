@@ -1,0 +1,6 @@
+{
+  "name": "flow-map",
+  "version": "1.0.1",
+  "description": "Maptree: a live galaxy map of what Claude is doing (files, shell, network, agents, ...) with the file tree below it.",
+  "types": "./types/index.d.ts"
+}

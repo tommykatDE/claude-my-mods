@@ -1,0 +1,6 @@
+{
+  "name": "usage-line",
+  "version": "0.4.0",
+  "description": "Band above the prompt: output speed (tok/s), context fill and plan usage (5-hour, weekly) with colors that shift green, amber, red; plays a chime when a long answer is done.",
+  "types": "./types/index.d.ts"
+}
