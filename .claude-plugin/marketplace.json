@@ -5,10 +5,6 @@
   },
   "plugins": [
     {
-      "name": "filetree-live",
-      "source": "./filetree-live"
-    },
-    {
       "name": "usage-line",
       "source": "./usage-line"
     },
