@@ -11,8 +11,8 @@ Small mods for the [Claude Code](https://claude.com/claude-code) desktop app.
 
 ```bash
 claude plugin marketplace add tommykatDE/claude-my-mods
-claude plugin install flow-map@my-mods
-claude plugin install usage-line@my-mods
+claude plugin install flow-map@tommykat-mods
+claude plugin install usage-line@tommykat-mods
 ```
 
 Restart the app afterwards so the mods load.
@@ -20,7 +20,7 @@ Restart the app afterwards so the mods load.
 ## Update
 
 ```bash
-claude plugin marketplace update my-mods
+claude plugin marketplace update tommykat-mods
 ```
 
 ## Notes
