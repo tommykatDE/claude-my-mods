@@ -1,4 +1,4 @@
-# claude-my-mods
+# tommykat-mods
 
 Small mods for the [Claude Code](https://claude.com/claude-code) desktop app.
 
@@ -10,7 +10,7 @@ Small mods for the [Claude Code](https://claude.com/claude-code) desktop app.
 ## Install
 
 ```bash
-claude plugin marketplace add tommykatDE/claude-my-mods
+claude plugin marketplace add tommykatDE/tommykat-mods
 claude plugin install flow-map@tommykat-mods
 claude plugin install usage-line@tommykat-mods
 ```
