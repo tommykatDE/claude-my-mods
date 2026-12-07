@@ -624,7 +624,7 @@ function marker(x: Ev, now: number): [string, string | undefined] {
 
 // ---------- demo: every effect at once, for looking at the design ----------
 
-const DEMO_ROOT = 'C:/Users/thoma/.claude/my-mods/flow-map'
+const DEMO_ROOT = 'C:/Users/you/projects/flow-map'
 
 // Fills the board with made-up events (all areas, errors, running nodes, every kind of arc) and
 // marks a few files in the tree. /maptree-demo again clears it.
